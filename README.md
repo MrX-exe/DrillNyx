@@ -1,1 +1,1 @@
-# DrillNyx
+# drillnyx
